@@ -18,8 +18,27 @@
                 class="w-full rounded border px-3 py-2"
             
             >
-                <option value="">-- Pilih Anggota</option>
+                <option value="">-- Pilih Anggota --</option>
+                {#each data.daftarAnggota as a}
+					<option value={a.id}>{a.nama}</option>
+				{/each}
             </select>
+            {#if form?.errors?.anggotaId}
+                <p class="mt-1 text-sm text-red-600">{form.errors.anggotaId[0]}</p>
+            {/if}
         </div>
+
+        <div>
+            <label for="saldo" class="mb-1 block text-sm font-medium">Saldo Awal</label>
+            <input type="number" name="saldo" id="saldo" class="w-full rounded border px-3 py-2">
+
+            {#if form?.errors?.saldo}
+                <p class="mt-1 text-sm text-red-600">{form.errors.saldo[0]}</p>
+            {/if}
+        </div>
+
+        <button type="button" class="rounded bg-emerald-700 px-4 py-2 text-white hover:bg-emerald-800">
+            Buka Rekening
+        </button>
     </form>
 </div>
