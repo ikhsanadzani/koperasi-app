@@ -11,7 +11,7 @@ export const menu = [
 	{
 		label: 'Simpanan',
 		children: [
-			{ label: 'Daftar Rekening Simpanan', href: '/simpanan/rekening' },
+			{ label: 'Daftar Rekening Simpanan', href: '/simpanan/' },
 			{ label: 'Pemindahbukuan', href: '/simpanan/pemindahbukuan' }
 		]
 	},
