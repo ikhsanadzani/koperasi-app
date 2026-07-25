@@ -13,7 +13,7 @@
 
 	<form method="POST" class="flex flex-col gap-4">
 		<div>
-			<label class="mb-1 block text-sm font-medium">Nama</label>
+			<label for="nama" class="mb-1 block text-sm font-medium">Nama</label>
 			<input
 				type="text"
 				name="nama"
@@ -25,7 +25,7 @@
 		</div>
 
 		<div>
-			<label class="mb-1 block text-sm font-medium">Wilayah</label>
+			<label for="wilayah" class="mb-1 block text-sm font-medium">Wilayah</label>
 			<input
 				type="text"
 				name="wilayah"
