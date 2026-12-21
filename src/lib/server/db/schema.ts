@@ -8,8 +8,6 @@ export const users = pgTable('users', {
 
    export const sessions = pgTable('sessions', {                               
         id: text('id').primaryKey(),                                               
-        userId: integer('user_id')                                                 
-            .notNull()                                                                 
-            .references(() => users.id, { onDelete: 'cascade' }),                      
+        userId: integer('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),                      
         expiresAt: timestamp('expires_at').notNull()                               
     }); 
