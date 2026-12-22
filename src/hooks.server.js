@@ -1,9 +1,9 @@
-import { redirect, type Handle } from '@sveltejs/kit';
+import { redirect } from '@sveltejs/kit';
 import { eq, and, gt } from 'drizzle-orm';                                  
 import { db } from '$lib/server/db';
 import { sessions, users } from '$lib/server/db/schema';
 
-export const handle: Handle = async ({ event, resolve }) => {               
+export const handle = async ({ event, resolve }) => {               
     const sessionId = event.cookies.get('session');
     event.locals.user = null;
 
