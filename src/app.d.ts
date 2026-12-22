@@ -3,7 +3,7 @@
 declare global {
 	namespace App {
 		interface Locals{
-			users: {
+			user: {
 				id: number;
 
 				username: string;
